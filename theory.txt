@@ -1,0 +1,18 @@
+                                           learnign 
+
+font family,
+
+@keyframe animations , form , to 
+
+transform property  
+
+ animation-name,animation-duration, animation-timing-function, animation-iteration-count, animation-direction,
+
+filter();
+
+
+                             library 
+
+ gsap,
+  
+ locomotive js ,
