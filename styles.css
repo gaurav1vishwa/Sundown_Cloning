@@ -8,10 +8,12 @@
     font-family: 'Neue Haas Display Medium';
     src: url(./fonts/NeueHaasDisplayMediu.ttf);
 }
+
 @font-face {
-    font-family:'Neue Haas Display Light';
+    font-family: 'Neue Haas Display Light';
     src: url(./fonts/NeueHaasDisplayLight.ttf);
 }
+
 @font-face {
     font-family: 'Neue Haas Display Roman';
     src: url(./fonts/NeueHaasDisplayRoman.ttf);
@@ -21,11 +23,19 @@ html,
 body {
     width: 100%;
     height: 100%;
+    background-color: #EFEAE3;
+}
+
+#main {
+    position: relative;
+    z-index: 10;
 }
 
 #page1 {
     width: 100%;
     min-height: 100vh;
+    background-color: #EFEAE3;
+    position: relative;
 }
 
 #page1 nav {
@@ -58,6 +68,7 @@ body {
     background-color: rgba(2, 2, 2, 0.048);
     position: relative;
     overflow: hidden;
+    z-index: 23;
 }
 
 #page1 .nav2 a::before {
@@ -115,6 +126,7 @@ body {
     border-radius: 3vw;
     position: relative
 }
+
 #animation {
     position: absolute;
     width: 46vw;
@@ -234,9 +246,8 @@ body {
 }
 
 #page2-bottom {
-    height: 80vh;
+    height: 100vh;
     width: 100%;
-    /* background-color: aliceblue; */
     padding: 4.5vw;
     display: flex;
     align-items: center;
@@ -264,7 +275,7 @@ body {
 #bottom-part2 p {
     font-weight: 200;
     margin-top: 2vw;
-    font-size: 1vw;
+    font-size: 1.2vw;
 }
 
 #page2 #gooey {
@@ -274,8 +285,6 @@ body {
     border-radius: 50%;
     background: linear-gradient(to top right, #ff2d03, #ff5c0b);
     /* background: linear-gradient(to top right,red,blue); */
-
-
     top: 58%;
     left: 25%;
     filter: blur(20px);
@@ -284,7 +293,6 @@ body {
     animation-iteration-count: infinite;
     animation-direction: alternate;
     animation-timing-function: ease-in-out;
-
 }
 
 @keyframes gooey {
@@ -298,8 +306,413 @@ body {
         transform: translate(-10%, 10%) skew(-12deg);
     }
 }
+
 #page3 {
     min-height: 100vh;
     width: 100%;
-    padding: 8vw 4vw;
+    background-color: #EFEAE3;
 }
+
+#page3 #container {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+}
+
+/* BOX */
+#page3 #container .box {
+    width: 100%;
+    height: 120px;
+    font-family: 'Neue Haas Display Medium';
+    text-transform: uppercase;
+    overflow: hidden;
+    position: relative;
+    padding-left: 20px;
+    cursor: pointer;
+}
+
+#page3 #container .box .content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+    z-index: 9;
+    padding-top: 20px;
+}
+
+#page3 #container .box .content-right {
+    display: block;
+    text-align: right;
+    font-family: 'Neue Haas Display Light';
+    padding: 10px 30px;
+
+}
+
+#page3 #container .box .content-right .h3 {
+    font-weight: 100;
+    padding-top: 1rem;
+    color: grey;
+    text-transform: capitalize;
+}
+
+/* TEXT */
+#page3 #container .box h1 {
+    font-size: 3vw;
+
+}
+
+/* ORANGE OVERLAY */
+#page3 #container .box .overflow {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(255, 123, 0);
+    position: absolute;
+    top: -100%;
+    left: 0;
+    transition: top ease 0.2s;
+}
+
+/* HOVER EFFECT */
+#page3 #container .box:hover .overflow {
+    top: 0;
+}
+
+/* BOTTOM LINE */
+#page3 #container .p {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.534);
+    width: 100%;
+}
+
+#image {
+    position: fixed;
+    width: 25vw;
+    height: 25vw;
+    left: 50%;
+    top: 5%;
+    z-index: 99;
+    background-color: red;
+    border-radius: 30px;
+    display: none;
+    background-position: center;
+    background-size: cover;
+}
+
+#page4 {
+    height: 10vh;
+    width: 100%;
+    /* margin-top: 5vw; */
+    padding: 6vw 1vw;
+    background-color: #EFEAE3;
+}
+
+#page4 h3 {
+    font-family: 'Neue Haas Display Light';
+    font-size: 15px;
+    padding: 1.4vw 2.4vw;
+    text-transform: capitalize;
+    border: 1px solid rgba(0, 0, 0, 0.527);
+    border-radius: 50px;
+    display: inline;
+    margin-left: 2vw;
+    cursor: pointer;
+}
+
+#page4 h3:hover {
+    background-color: rgba(0, 0, 0, 0.808);
+    color: rgba(255, 255, 255, 0.863);
+    transition: 2s ease;
+}
+
+#page5 {
+    height: 110vh;
+    width: 100%;
+    background-color: #EFEAE3;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#page5 .container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 2vw;
+    overflow: hidden;
+    margin: 3vw 2vw;
+    background-color: black;
+}
+
+#page5 .left {
+    height: 100%;
+    width: 50%;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#page5 .left .top {
+    width: 60%;
+    height: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: left;
+    flex-direction: column;
+    padding-left: 25px;
+    gap: -40px;
+}
+
+#page5 .left h1 {
+    font-size: 4vw;
+    margin: 0.6vw 0;
+    text-transform: capitalize;
+    color: rgba(255, 255, 255, 0.411);
+
+}
+
+#page5 .left .top .heading1 {
+    font-family: 'Neue Haas Display Medium';
+    margin-left: -25px;
+    color: white;
+}
+
+#page5 .left .bottom {
+    width: 60%;
+    height: auto;
+    font-size: 1.3vw;
+    line-height: 1.3vw;
+}
+
+#page5 .left .bottom .p {
+    font-family: 'Neue Haas Display Light';
+    text-align: start;
+    color: rgba(255, 255, 255, 0.781);
+
+}
+
+#page5 .right {
+    height: 100%;
+    width: 60%;
+    background-color: black;
+    border-radius: 2vw;
+    background-position: center;
+    background-size: cover;
+    background-image: url(images/background1.webp);
+}
+
+#page6 {
+    width: 100%;
+    height: 20vh;
+    color: black;
+    /* margin-top: 7vw;
+    margin-left: 6vw; */
+    padding: 13vw 6vw;
+    overflow: hidden;
+    background-color: #EFEAE3;
+}
+
+#page6 i {
+    color: red;
+}
+
+#page7 {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    height: 100vh;
+    margin-top: -4vw;
+    background-color: #EFEAE3;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    cursor: grab;
+    user-select: none;
+
+    /* hide scrollbar */
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* Edge */
+}
+
+#page7::-webkit-scrollbar {
+    display: none;
+    /* Chrome / Safari */
+}
+
+/* IMPORTANT: boxes must have width */
+#page7 .box {
+    width: 25%;
+    /* adjust if needed */
+    height: 60%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    padding: 0 2vw;
+    gap: 3vw;
+    margin-left: 4vw;
+    font-size: 17px;
+    letter-spacing: 3px;
+}
+
+#page7 .box .right {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    gap: 2vw;
+}
+
+#page7 .box4 .right img {
+    margin-top: 5vw;
+    object-fit: cover;
+}
+
+#page7 .box4 .left {
+    height: 500px;
+}
+
+#page7 .box6 .right img {
+    object-fit: cover;
+    margin-top: 5vw;
+}
+
+#page7 .box .left {
+    min-height: 100%;
+    width: 1px;
+    border-left: 1px;
+    background-color: rgba(0, 0, 0, 0.11);
+}
+
+#page7 .box6 .right .bottom {
+    margin-bottom: 0.7vw;
+}
+
+#page7 .box6 .left {
+    height: 500px;
+}
+
+#page7:active {
+    cursor: grabbing;
+}
+
+#page8 {
+    width: 100%;
+    height: 100vh;
+
+}
+
+.fixedbox {
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+    bottom: 0%;
+    left: 0%;
+    background: linear-gradient(to top,red, black, red);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    color: #EFEAE3;
+
+   
+}
+
+.fixedbox .box1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 55%;
+    width: 100%;
+}
+
+.fixedbox .box2 {
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11.5vw;
+    font-family: 'Neue Haas Display Medium';
+
+
+
+}
+
+.fixedbox .box3 {
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw 2vw;
+    border-top: 1px solid black;
+    font-family: 'Neue Haas Display Medium';
+
+}
+
+.fixedbox .box1 .left {
+    display: flex;
+    align-items: left;
+    justify-content: space-evenly;
+    flex-direction: column;
+    margin-left: 5vw;
+    font-size: 30px;
+    font-family: 'Neue Haas Display Medium';
+    color: #EFEAE3;
+
+}
+
+.fixedbox .box1 .right {
+    display: flex;
+    align-items: left;
+    justify-content: space-evenly;
+    flex-direction: column;
+    margin: 2vw 9vw;
+    font-size: 20px;
+    font-family: 'Neue Haas Display Light';
+
+}
+
+.fixedbox .box1 .right p {
+    display: flex;
+    align-items: left;
+    justify-content: space-evenly;
+    flex-direction: column;
+    margin-bottom: 2vw;
+
+}
+
+.fixedbox .box1 .right .p2 {
+    padding-bottom: 5px;
+    border-bottom: 1px solid black;
+    font-size: 17px;
+}
+
+
+
+
+
+
+
+
+@media (max-width: 600px) {
+
+
+#page1 .nav2 a {
+    display: none;
+}
+#page1 .nav2 .a1 {
+    font-weight: 600;
+    font-size: 3vw;
+    display:block;
+}
+}
+
